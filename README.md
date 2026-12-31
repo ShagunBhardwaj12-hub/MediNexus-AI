@@ -5,7 +5,7 @@
 
 ## 🔗 Links
 
-- **Live Website (Render):** https://medinexus-project.onrender.com/
+- **Live Website (Render):** https://medinexus-v8qz.onrender.com/
 - **API Docs (live):** https://medinexus-project.onrender.com/docs
 - **GitHub Repository:** https://github.com/ShagunBhardwaj12-hub/MediNexus-AI
 
