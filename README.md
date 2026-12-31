@@ -357,7 +357,7 @@ MediNexus is a demonstration and development project. It uses demo and simulated
 - Integration with hospital management systems
 - Scalable cloud database
 
-## 👩‍💻 Author
+## 👩‍💻 Author   
 
 **Shagun Bhardwaj**
 GitHub: [shagunbhardwaj12-hub](https://github.com/shagunbhardwaj12-hub)
